@@ -68,3 +68,61 @@ pipeline {
         }
     }
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// this is for SonarQube the checker the all code is good or not 
+
+# pipeline {
+#     agent any
+
+#     stages {
+
+#         stage('Checkout') {
+#             steps {
+#                 git branch: 'main',
+#                     url: 'https://github.com/Pawandubey11/Finance-Management.git'
+#             }
+#         }
+
+#         stage('SonarQube Analysis') {
+#             steps {
+#                 script {
+#                     def scannerHome = tool 'SonarScanner'
+
+#                     withSonarQubeEnv('SonarQube') {
+#                         sh """
+#                             ${scannerHome}/bin/sonar-scanner \
+#                             -Dsonar.projectKey=Finance-Management \
+#                             -Dsonar.projectName=Finance-Management \
+#                             -Dsonar.sources=. \
+#                             -Dsonar.java.binaries=.
+#                         """
+#                     }
+#                 }
+#             }
+#         }
+#     }
+# }
